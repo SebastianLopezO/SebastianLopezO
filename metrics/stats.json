@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-11-29T14:29:57.068Z",
+  "generatedAt": "2026-11-30T17:21:06.057Z",
   "login": "SebastianLopezO",
   "github": {
     "visibility": "owner",
     "since": "2022-02-26",
     "totals": {
-      "contributions": 32382,
-      "commits": 31439,
+      "contributions": 32738,
+      "commits": 31795,
       "pullRequests": 276,
       "reviews": 569,
       "issues": 51,
       "repositoriesCreated": 34,
-      "activeDays": 832,
-      "days": 1738
+      "activeDays": 833,
+      "days": 1739
     },
     "years": [
       {
@@ -65,27 +65,27 @@
       },
       {
         "year": 2026,
-        "contributions": 24849,
-        "commits": 24358,
+        "contributions": 25205,
+        "commits": 24714,
         "pullRequests": 216,
         "reviews": 259,
         "issues": 0,
         "repositoriesCreated": 13,
         "restricted": 0,
-        "activeDays": 333,
-        "days": 333
+        "activeDays": 334,
+        "days": 334
       }
     ],
     "streaks": {
       "longest": {
-        "days": 532,
+        "days": 533,
         "from": "2025-06-16",
-        "to": "2026-11-29"
+        "to": "2026-11-30"
       },
       "current": {
-        "days": 532,
+        "days": 533,
         "from": "2025-06-16",
-        "to": "2026-11-29"
+        "to": "2026-11-30"
       }
     },
     "bestDay": {
@@ -93,18 +93,18 @@
       "contributions": 723
     },
     "weekdays": [
-      2311,
-      5211,
+      2603,
+      5233,
       5739,
       5495,
       3815,
       6796,
-      3015
+      3057
     ],
     "repositories": {
       "owned": 29,
-      "contributedTo": 211,
-      "private": 140
+      "contributedTo": 213,
+      "private": 141
     },
     "organizations": {
       "member": 12,
@@ -113,13 +113,13 @@
     "languagesByCommits": [
       {
         "name": "TypeScript",
-        "commits": 14735,
-        "share": 53.6
+        "commits": 14678,
+        "share": 52.9
       },
       {
         "name": "Python",
-        "commits": 7504,
-        "share": 27.3
+        "commits": 7734,
+        "share": 27.9
       },
       {
         "name": "Java",
@@ -128,18 +128,18 @@
       },
       {
         "name": "JavaScript",
-        "commits": 760,
-        "share": 2.8
+        "commits": 687,
+        "share": 2.5
+      },
+      {
+        "name": "Go",
+        "commits": 676,
+        "share": 2.4
       },
       {
         "name": "Jupyter Notebook",
         "commits": 658,
         "share": 2.4
-      },
-      {
-        "name": "Go",
-        "commits": 644,
-        "share": 2.3
       },
       {
         "name": "HTML",
@@ -148,7 +148,7 @@
       },
       {
         "name": "PowerShell",
-        "commits": 523,
+        "commits": 539,
         "share": 1.9
       },
       {
@@ -157,9 +157,9 @@
         "share": 0.8
       },
       {
-        "name": "PHP",
-        "commits": 206,
-        "share": 0.7
+        "name": "Rust",
+        "commits": 213,
+        "share": 0.8
       }
     ]
   },

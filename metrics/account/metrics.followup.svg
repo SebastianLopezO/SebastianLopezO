@@ -204,13 +204,13 @@
                             </mask>
                             <rect mask="url(#pr-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
                             <rect mask="url(#issues-bar)" x="0" y="0" width="0" height="8" fill="#238636"/>
-                            <rect mask="url(#issues-bar)" x="0" y="0" width="20.41237113402062" height="8" fill="#56d364"/>
-                            <rect mask="url(#issues-bar)" x="20.41237113402062" y="0" width="0" height="8" fill="#8B949E"/>
-                            <rect mask="url(#issues-bar)" x="19.656357388316152" y="0" width="0.7560137457044673" height="8" fill="#c9d1d9"/>
-                            <rect mask="url(#issues-bar)" x="20.41237113402062" y="0" width="3.0240549828178693" height="8" fill="#da3633"/>
-                            <rect mask="url(#issues-bar)" x="23.43642611683849" y="0" width="51.40893470790378" height="8" fill="#ff7b72"/>
-                            <rect mask="url(#issues-bar)" x="74.84536082474227" y="0" width="22.680412371134018" height="8" fill="#8957e5"/>
-                            <rect mask="url(#issues-bar)" x="97.5257731958763" y="0" width="122.47422680412372" height="8" fill="#d2a8ff"/>
+                            <rect mask="url(#issues-bar)" x="0" y="0" width="20.342465753424655" height="8" fill="#56d364"/>
+                            <rect mask="url(#issues-bar)" x="20.342465753424655" y="0" width="0" height="8" fill="#8B949E"/>
+                            <rect mask="url(#issues-bar)" x="19.58904109589041" y="0" width="0.7534246575342465" height="8" fill="#c9d1d9"/>
+                            <rect mask="url(#issues-bar)" x="20.342465753424655" y="0" width="3.013698630136986" height="8" fill="#da3633"/>
+                            <rect mask="url(#issues-bar)" x="23.35616438356164" y="0" width="51.986301369863014" height="8" fill="#ff7b72"/>
+                            <rect mask="url(#issues-bar)" x="75.34246575342465" y="0" width="22.602739726027394" height="8" fill="#8957e5"/>
+                            <rect mask="url(#issues-bar)" x="97.94520547945204" y="0" width="122.05479452054794" height="8" fill="#d2a8ff"/>
                         </svg>
                         <div class="field blue fill-width">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -242,7 +242,7 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#da3633" fill-rule="evenodd" d="M10.72 1.227a.75.75 0 011.06 0l.97.97.97-.97a.75.75 0 111.06 1.061l-.97.97.97.97a.75.75 0 01-1.06 1.06l-.97-.97-.97.97a.75.75 0 11-1.06-1.06l.97-.97-.97-.97a.75.75 0 010-1.06zM12.75 6.5a.75.75 0 00-.75.75v3.378a2.251 2.251 0 101.5 0V7.25a.75.75 0 00-.75-.75zm0 5.5a.75.75 0 100 1.5.75.75 0 000-1.5zM2.5 3.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.25 1a2.25 2.25 0 00-.75 4.372v5.256a2.251 2.251 0 101.5 0V5.372A2.25 2.25 0 003.25 1zm0 11a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                                 </svg>
-                                <span class="no-wrap">72 <small>closed</small></span>
+                                <span class="no-wrap">73 <small>closed</small></span>
                             </div>
                         </div>
                         <div class="field blue fill-width">
@@ -275,7 +275,7 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#ff7b72" fill-rule="evenodd" d="M10.72 1.227a.75.75 0 011.06 0l.97.97.97-.97a.75.75 0 111.06 1.061l-.97.97.97.97a.75.75 0 01-1.06 1.06l-.97-.97-.97.97a.75.75 0 11-1.06-1.06l.97-.97-.97-.97a.75.75 0 010-1.06zM12.75 6.5a.75.75 0 00-.75.75v3.378a2.251 2.251 0 101.5 0V7.25a.75.75 0 00-.75-.75zm0 5.5a.75.75 0 100 1.5.75.75 0 000-1.5zM2.5 3.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.25 1a2.25 2.25 0 00-.75 4.372v5.256a2.251 2.251 0 101.5 0V5.372A2.25 2.25 0 003.25 1zm0 11a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                                 </svg>
-                                <span class="no-wrap">68 <small>closed</small></span>
+                                <span class="no-wrap">69 <small>closed</small></span>
                             </div>
                         </div>
                     </section>

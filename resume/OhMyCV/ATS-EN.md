@@ -1,96 +1,74 @@
 # Sebastián López Osorno
 
-<span class="iconify" data-icon="tabler:world"></span> [sebastianlopezo.page](https://sebastianlopezo.page/)
-  : <span class="iconify" data-icon="tabler:brand-linkedin"></span> [linkedin/sebastianlopezosorno](https://linkedin.com/in/sebastianlopezosorno/)
-  : <span class="iconify" data-icon="tabler:brand-github"></span> [github/SebastianLopezO](https://github.com/SebastianLopezO)
-
-<span class="iconify" data-icon="tabler:mail"></span> [sebastianlopezosorno2005@gmail.com](mailto:sebastianlopezosorno2005@gmail.com)
-  : <span class="iconify" data-icon="tabler:phone"></span> [+57 300 232 9213](https://wa.me/573002329213)
-  : <span class="iconify" data-icon="ic:outline-location-on"></span> Medellín, Colombia
+<p class="header-contact">
+Medellín, Colombia · <a href="mailto:sebastianlopezosorno2005@gmail.com">sebastianlopezosorno2005@gmail.com</a> · +57 300 232 9213<br>
+<a href="https://sebastianlopezo.page">https://sebastianlopezo.page</a> · <a href="https://linkedin.com/in/sebastianlopezosorno">https://linkedin.com/in/sebastianlopezosorno</a> · <a href="https://github.com/SebastianLopezO">https://github.com/SebastianLopezO</a>
+</p>
 
 ## Professional Profile
 
-Backend and integration developer with 4+ years of experience, in the final semester of Computer Engineering. I own a platform of 20+ FastAPI services that keeps Zoho CRM in sync with the academic systems of 15+ education clients in Latin America and Spain, over SOAP, REST, SQL Server, and FTP, and I built the observability stack that watches it. At a marketing agency I build admissions funnels, CRM automations, and results APIs. I started in 2022 as a data analyst, so before I build an integration I check which decision depends on its data. Case studies: [sebastianlopezo.page/en/projects](https://sebastianlopezo.page/en/projects).
+Backend and integration engineer with 4+ years of experience, in the final semester of Computer Engineering (graduation Mar 2027). Lead 20+ FastAPI integration services and a shared Go 1.26+ platform library connecting Zoho CRM with academic systems across 15+ education institutions in Latin America and Spain, plus Azure Container Apps, Bicep, and full OpenTelemetry observability. At a MarTech agency (parallel remote B2B consulting), built a platform publishing 120+ landing pages across 140+ repositories and a 12-service multi-tenant AI decision platform in Go, Rust, and SolidJS. Case studies: [https://sebastianlopezo.page/en/projects](https://sebastianlopezo.page/en/projects).
 
 ## Work Experience
 
-**IT Manager & Backend Integration Lead** 
-: **TIVENOS** 
-: **Jun 2025 – Present | Remote**
-- Own 20+ FastAPI integration services (Python, uv, PostgreSQL) that sync Zoho CRM with the academic systems of 15+ education clients, so applicants, payments, and enrollments move without manual entry.
-- Integrate student information systems through REST, SOAP/WS-Security (Zeep), SQL Server over VPN, and FTP. Long syncs run as background jobs that answer 202 Accepted and log each run in the CRM.
-- Ship every service as a hardened Docker image on GHCR, deployed with Compose through GitHub Actions on Linux servers behind Nginx.
-- Built the observability stack: OpenTelemetry traces in Tempo, metrics in Prometheus, logs in Loki, and Grafana with 4 dashboards, 18 uptime probes, and 12 alert rules sent to Telegram.
-- Built the email signature service (FastAPI, Jinja2) for the group's five brands, with a text fallback that holds up in desktop Outlook.
-- Develop Zoho CRM widgets, admissions forms, Deluge automations, and Zoho Analytics dashboards in SQL.
+**Backend Integration Lead & IT Operations**
+: **TIVENOS**
+: **Jun 2025 – Present | Remote — B2B Consulting**
+- Lead 20+ FastAPI services (Python, uv, PostgreSQL) and a shared Go 1.26+ platform library syncing Zoho CRM with academic systems for 15+ education clients over REST, SOAP/WS-Security (Zeep), SQL Server over VPN, and FTP, processing long syncs as 202 Accepted background jobs.
+- Ship hardened Docker images to GHCR via GitHub Actions and operate Azure Container Apps, Bicep IaC, Azure Key Vault, WAF, and Microsoft Entra ID alongside Linux/Nginx deployments.
+- Built the observability stack: OpenTelemetry traces in Tempo, Prometheus metrics, Loki logs, and Grafana with 4 dashboards, 18 uptime probes, and 12 Telegram alert rules.
+- Deliver Zoho CRM widgets, Astro and .NET 9 admissions forms, a 5-brand email signature service (FastAPI, Jinja2) with desktop Outlook fallback, Deluge automations, and SQL-backed Zoho Analytics dashboards.
 
-**CRM & MarTech Developer** 
-: **ADCOM GROUP** 
-: **Feb 2025 – Present | Remote**
-- Configure Zoho CRM modules, workflows, and custom Deluge functions to automate sales operations.
-- Built 100+ admissions landing pages and microsites connected to Zoho Forms and Zoho CRM.
-- Integrate WhatsApp, Meta Ads, and Google Ads with the CRM through REST APIs and webhooks.
-- For two national lottery brands, built results APIs with Spring Boot and Thymeleaf and a daily results email sent through Amazon SES.
-- Automated lead contact with AI agents in Dapta and built internal applications in Zoho Creator.
-- Since Jun 2025, administer the VPS (Docker, Nginx, SSL, Prometheus, Nagios, n8n) that hosts the agency's internal tools.
+**CRM & MarTech Developer**
+: **ADCOM GROUP**
+: **Feb 2025 – Present | Remote — B2B Consulting**
+- Built and operate the landing-page platform publishing 120+ admissions microsites across 140+ repositories for 6+ universities, with GitHub Actions, Nginx, Lighthouse checks, and bulk fleet automation scripts.
+- Architected and built a 12-service multi-tenant AI decision platform (Go, Rust, SolidJS, PostgreSQL RLS, TimescaleDB, Valkey, Terraform, AWS Step Functions) with 2,000+ automated web tests and 12 Redis/Valkey Lua scripts.
+- Configure Zoho CRM modules, Deluge functions, Zoho Creator apps, and REST/webhook integrations for WhatsApp, Meta Ads, Google Ads, and AI lead-outreach agents in Dapta.
+- Built Spring Boot and Thymeleaf results APIs and daily Amazon SES email automations for two national lottery brands; administer the agency VPS (Docker, Nginx, SSL, Prometheus, Nagios, n8n).
 
-**Backend Developer & Data Analyst** 
+**Backend Developer & Data Analyst**
 : **MUV-U S.A.S (study-abroad agency)**
 : **Jul 2023 – Jan 2025 | Hybrid**
-- Built Power BI reports with DAX for the finance, sales, and marketing areas.
-- Cleaned and validated the CRM data that commercial analysis relied on.
-- Automated repetitive CRM operations to reduce the manual workload of the sales team.
-- Designed the incoming-data architecture and developed web components for the company platform.
-- Administered servers and IT infrastructure and provided technical support to internal users.
+- Built interactive Power BI reports with DAX for finance, sales, and marketing after auditing and cleaning the underlying CRM data.
+- Automated repetitive CRM workflows, designed the incoming-data architecture, developed web components, and administered company servers and user IT support.
 
-**Data Analyst (Internship)** 
-: **Quipux S.A.S** 
+**Data Analyst (Internship)**
+: **Quipux S.A.S**
 : **Aug 2022 – May 2023 | Hybrid**
-- Automated data extraction, cleaning, and reporting routines with Python scripts and SQL queries.
-- Built visual reports on revenue collection and mobility for management.
-- Prepared and transformed data (ETL) for analysis and periodic KPI tracking.
+- Automated ETL extraction, database cleanup, and periodic revenue-collection and mobility KPI reports with Python scripts and SQL queries.
 
-## Technical Skills 
+## Technical Skills
 
-- **Backend & APIs:** **Python** (FastAPI, Django), **Java** (Spring Boot), **Node.js**, REST, SOAP/WS-Security (Zeep), Webhooks, JWT.
-- **CRM & Automation:** **Zoho CRM**, Zoho Creator, Zoho Analytics, **Deluge**, n8n, Zapier, and Dapta.
-- **Data & BI:** **SQL**, **Power BI** (DAX), **Pandas**, Zoho Analytics, ETL, and reporting automation.
-- **Databases:** **PostgreSQL**, **MySQL**, SQL Server, **MongoDB**, and **Redis**.
-- **Frontend:** **React**, **TypeScript**, Next.js, Vite, and **Tailwind CSS**.
-- **DevOps & Observability:** **Docker** & Compose, **GitHub Actions**, GHCR, **Nginx**, **Linux**, OpenTelemetry, Prometheus, Loki, Tempo, Grafana.
-- **Testing & QA:** **PyTest**, **JUnit**, Vitest, and API validation in **Postman**.
-- **IoT Engineering:** **ESP32**, **MicroPython**, MQTT over TLS, and **C++**.
-- **SEO & Analytics:** Technical SEO, Google Search Console, and **GA4**.
-- **Languages:** Spanish (native), English (professional working proficiency), and Portuguese (elementary).
+- **Backend & Languages:** **Python** (FastAPI, Django), **Go 1.26+** (Echo, gRPC, Protobuf), **Rust** (Axum, Tonic, Embassy), **Java** (Spring Boot, Spring Security), **TypeScript**, **.NET 9**, Node.js, REST, SOAP/WS-Security (Zeep), OAuth 2.0, JWT, Deluge.
+- **Databases & Data:** **PostgreSQL** (RLS), **TimescaleDB**, **Valkey** / Redis, SQL Server, MySQL, MongoDB, **SQL**, **Polars**, **DuckDB**, Apache Parquet, Pandas, **Power BI** (DAX), Zoho Analytics.
+- **Frontend & Web:** **SolidJS**, **Astro**, **React**, Next.js, **Bun**, Vite, Tailwind CSS, HTML/CSS, Technical SEO, GA4.
+- **Cloud, DevOps & Security:** **Docker** & Compose, **Terraform**, **Azure** (Container Apps, Bicep, Key Vault, WAF, Entra ID), **AWS** (SES, SNS, S3, IAM, Step Functions), **GitHub Actions**, GHCR, Nginx, Linux, OpenTelemetry, Prometheus, Grafana, Loki, Tempo, Trivy, Snyk, Semgrep, CodeQL.
+- **CRM, AI & IoT:** **Zoho CRM**, Zoho Creator, Zoho Bulk API, n8n, Dapta, scikit-learn, FastMCP, RAG/LoRA, **ESP32**, EMQX MQTT/TLS.
+- **Testing & QA:** **PyTest**, **JUnit**, **Vitest**, **Playwright**, Lighthouse CI, k6, Postman.
+- **Languages:** Spanish (Native) · English (Professional working proficiency — B2) · Portuguese (Elementary — A2).
 
 ## Education
 
-**Diploma in Cybersecurity (in progress)**
+**Diploma in Cybersecurity and Digital Resilience (Completed)**
 : **Politécnico Colombiano Jaime Isaza Cadavid**
 : **Sep – Dec 2026**
-- Labs on the vulnerability analysis of an FTP service, a capture-the-flag exercise, and the response to a cyberattack, with Kali Linux and Nmap.
+- Completed 8 practical Kali Linux modules covering OSINT, Nmap reconnaissance, OWASP Top 10 web auditing, CTF privilege escalation, Wireshark forensics, and NIST/SANS incident response.
 
-**Computer Engineering (final semester)**  
-: **Politécnico Colombiano Jaime Isaza Cadavid** 
+**Computer Engineering (Final Semester)**
+: **Politécnico Colombiano Jaime Isaza Cadavid**
 : **2022 – 2026 · Graduation Mar 2027**
-- Training in computer science, software engineering, artificial intelligence, networks, and operating systems.
-- Projects in Java, Python, Spring Boot, MongoDB, Docker, React, and IoT on ESP32.
+- Computer science, software engineering, distributed systems, AI, networks, and operating systems; created SmartPot (21 public repos, Stack B in Go/Rust/SolidJS) and GoPoli (Next.js/Spring Boot PWA).
 
-**Software Programming Technician** 
-: **SENA – IUSH** 
+**Software Programming Technician**
+: **SENA – IUSH**
 : **2022 – 2023**
-- Software lifecycle: requirements analysis, design, development, and deployment of web applications.
-- Web and backend applications with PHP, JavaScript, MySQL, Git, and Composer.
+- Requirements analysis, database modeling, backend/web applications (PHP, C#, MySQL, JavaScript, Git).
 
-**Assistant Software Development Technician** 
-: **I.E. Pascual Bravo** 
-: **2020 – 2021**
-- Programming logic, algorithms, data structures, object-oriented programming, and relational databases.
-
-**High School with IT Specialization** 
-: **I.E. INEM José Félix de Restrepo** 
+**Assistant Software Development Technician · High School (IT Specialization)**
+: **I.E. Pascual Bravo · I.E. INEM José Félix de Restrepo**
 : **2019 – 2021**
-- Technical high school diploma focused on computing fundamentals, algorithms, and web design.
+- Programming logic, algorithms, data structures, OOP, relational databases, and web fundamentals.
 
 ## Key Certifications
 
@@ -102,22 +80,18 @@ Backend and integration developer with 4+ years of experience, in the final seme
 : **Platzi**
 : **Sep 2024**
 
+**Data Science & AI · Cybersecurity (Engancha TIC 2.0)**
+: **Universidad de Antioquia**
+: **Dec 2023**
+
 **Problem Solving (Basic)**
 : **HackerRank**
 : **Mar 2023**
-
-**Data Science & AI – Engancha TIC 2.0**
-: **Universidad de Antioquia**
-: **Dec 2023**
-
-**Cybersecurity – Engancha TIC 2.0**
-: **Universidad de Antioquia**
-: **Dec 2023**
 
 **Python Django 2**
 : **Sapiencia · Comfenalco Antioquia**
 : **Nov 2023**
 
-**IoT: Communication Protocols**
-: **Platzi**
-: **Dec 2023**
+**Gamified Ethical Hacking HACKLAB**
+: **HackerMentor**
+: **Aug 2023**

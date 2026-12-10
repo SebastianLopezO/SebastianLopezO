@@ -1,5 +1,7 @@
 # Sebastián López Osorno
 
+<p class="header-title">Ingeniero Informático · DevSecOps</p>
+
 <p class="header-contact">
 Medellín, Colombia · <a href="mailto:sebastianlopezosorno2005@gmail.com">sebastianlopezosorno2005@gmail.com</a> · +57 300 232 9213<br>
 <a href="https://sebastianlopezo.page">https://sebastianlopezo.page</a> · <a href="https://linkedin.com/in/sebastianlopezosorno">https://linkedin.com/in/sebastianlopezosorno</a> · <a href="https://github.com/SebastianLopezO">https://github.com/SebastianLopezO</a>
@@ -7,7 +9,7 @@ Medellín, Colombia · <a href="mailto:sebastianlopezosorno2005@gmail.com">sebas
 
 ## Perfil profesional
 
-Ingeniero backend, de integraciones y plataforma con más de 4 años de experiencia, en el último semestre de Ingeniería Informática (grado mar 2027). Lidero más de 20 servicios de integración en FastAPI y una librería compartida en Go 1.26+ que mantienen Zoho CRM sincronizado con sistemas académicos de más de 15 instituciones educativas en Latinoamérica y España, respaldados por Azure Container Apps, Bicep y observabilidad OpenTelemetry. En consultoría B2B remota paralela para una agencia MarTech, construí una plataforma que publica más de 120 landing pages en más de 140 repositorios y diseñé una plataforma multi-tenant de decisión IA de 12 servicios en Go, Rust y SolidJS. Casos de estudio: [https://sebastianlopezo.page/es/projects](https://sebastianlopezo.page/es/projects).
+Ingeniero Informático con más de 4 años de experiencia en backend, integraciones, plataforma y DevSecOps. Lidero más de 20 servicios de integración en FastAPI y una librería compartida en Go 1.26+ que mantienen Zoho CRM sincronizado con sistemas académicos de más de 15 instituciones educativas en Latinoamérica y España, respaldados por Azure Container Apps, Bicep y observabilidad OpenTelemetry. En consultoría B2B remota paralela para una agencia MarTech, construí una plataforma que publica más de 120 landing pages en más de 140 repositorios y diseñé una plataforma multi-tenant de decisión IA de 12 servicios en Go, Rust y SolidJS. Casos de estudio: [https://sebastianlopezo.page/es/projects](https://sebastianlopezo.page/es/projects).
 
 También lidero SmartPot (21 repositorios públicos migrados a Stack B en Go 1.26, Rust, SolidJS, TimescaleDB, Valkey y FastMCP, con el 93 % de los commits humanos) y soy el principal contribuidor de GoPoli, una PWA de viajes compartidos universitarios. Completé los 8 módulos del Diplomado en Ciberseguridad en diciembre de 2026.
 
@@ -59,9 +61,9 @@ También lidero SmartPot (21 repositorios públicos migrados a Stack B en Go 1.2
 : **Sep – Dic 2026**
 - Completados 8 módulos prácticos en Kali Linux: OSINT, reconocimiento con Nmap, auditoría web OWASP Top 10 (Burp Suite, sqlmap), CTF con escalada de privilegios, forense en Wireshark y respuesta a incidentes NIST/SANS.
 
-**Ingeniería Informática (Último Semestre)**
+**Ingeniería Informática**
 : **Politécnico Colombiano Jaime Isaza Cadavid**
-: **2022 – 2026 · Grado Mar 2027**
+: **2022 – 2026**
 - Ciencias de la computación, arquitectura de software, sistemas distribuidos, IA, visión por computador, redes Cisco, sistemas operativos y matemática aplicada; creador de SmartPot y GoPoli.
 
 **Técnico en Programación de Software**

@@ -1,5 +1,7 @@
 # Sebastián López Osorno
 
+<p class="header-title">Computer Engineer · DevSecOps</p>
+
 <p class="header-contact">
 Medellín, Colombia · <a href="mailto:sebastianlopezosorno2005@gmail.com">sebastianlopezosorno2005@gmail.com</a> · +57 300 232 9213<br>
 <a href="https://sebastianlopezo.page">https://sebastianlopezo.page</a> · <a href="https://linkedin.com/in/sebastianlopezosorno">https://linkedin.com/in/sebastianlopezosorno</a> · <a href="https://github.com/SebastianLopezO">https://github.com/SebastianLopezO</a>
@@ -7,7 +9,7 @@ Medellín, Colombia · <a href="mailto:sebastianlopezosorno2005@gmail.com">sebas
 
 ## Professional Profile
 
-Backend, integration, and platform engineer with 4+ years of experience, in the final semester of Computer Engineering (graduation Mar 2027). Lead 20+ FastAPI integration services and a shared Go 1.26+ platform library keeping Zoho CRM synced with academic systems across 15+ education institutions in Latin America and Spain, backed by Azure Container Apps, Bicep, and OpenTelemetry observability. In parallel remote B2B consulting for a MarTech agency, built a platform publishing 120+ landing pages across 140+ repositories and architected a 12-service multi-tenant AI decision platform in Go, Rust, and SolidJS. Case studies: [https://sebastianlopezo.page/en/projects](https://sebastianlopezo.page/en/projects).
+Computer Engineer with 4+ years of experience in backend, integrations, platform, and DevSecOps. Lead 20+ FastAPI integration services and a shared Go 1.26+ platform library keeping Zoho CRM synced with academic systems across 15+ education institutions in Latin America and Spain, backed by Azure Container Apps, Bicep, and OpenTelemetry observability. In parallel remote B2B consulting for a MarTech agency, built a platform publishing 120+ landing pages across 140+ repositories and architected a 12-service multi-tenant AI decision platform in Go, Rust, and SolidJS. Case studies: [https://sebastianlopezo.page/en/projects](https://sebastianlopezo.page/en/projects).
 
 I also lead SmartPot (21 public repositories migrated to Stack B in Go 1.26, Rust, SolidJS, TimescaleDB, Valkey, and FastMCP, accounting for 93% of human commits) and am the main contributor to GoPoli, a ride-sharing PWA for university students. Completed the 8-module Cybersecurity Diploma in December 2026.
 
@@ -59,9 +61,9 @@ I also lead SmartPot (21 public repositories migrated to Stack B in Go 1.26, Rus
 : **Sep – Dec 2026**
 - Completed 8 practical Kali Linux lab modules: OSINT, Nmap reconnaissance, OWASP Top 10 web auditing (Burp Suite, sqlmap), CTF privilege escalation, Wireshark packet forensics, and NIST/SANS incident response.
 
-**Computer Engineering (Final Semester)**
+**Bachelor's in Computer Engineering**
 : **Politécnico Colombiano Jaime Isaza Cadavid**
-: **2022 – 2026 · Graduation Mar 2027**
+: **2022 – 2026**
 - Computer science, software architecture, distributed systems, AI, computer vision, Cisco networking, operating systems, and applied mathematics; built SmartPot and GoPoli.
 
 **Software Programming Technician**

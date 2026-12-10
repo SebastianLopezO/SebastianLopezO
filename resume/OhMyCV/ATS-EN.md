@@ -1,5 +1,7 @@
 # Sebastián López Osorno
 
+<p class="header-title">Computer Engineer · DevSecOps</p>
+
 <p class="header-contact">
 Medellín, Colombia · <a href="mailto:sebastianlopezosorno2005@gmail.com">sebastianlopezosorno2005@gmail.com</a> · +57 300 232 9213<br>
 <a href="https://sebastianlopezo.page">https://sebastianlopezo.page</a> · <a href="https://linkedin.com/in/sebastianlopezosorno">https://linkedin.com/in/sebastianlopezosorno</a> · <a href="https://github.com/SebastianLopezO">https://github.com/SebastianLopezO</a>
@@ -7,7 +9,7 @@ Medellín, Colombia · <a href="mailto:sebastianlopezosorno2005@gmail.com">sebas
 
 ## Professional Profile
 
-Backend and integration engineer with 4+ years of experience, in the final semester of Computer Engineering (graduation Mar 2027). Lead 20+ FastAPI integration services and a shared Go 1.26+ platform library connecting Zoho CRM with academic systems across 15+ education institutions in Latin America and Spain, plus Azure Container Apps, Bicep, and full OpenTelemetry observability. At a MarTech agency (parallel remote B2B consulting), built a platform publishing 120+ landing pages across 140+ repositories and a 12-service multi-tenant AI decision platform in Go, Rust, and SolidJS. Case studies: [https://sebastianlopezo.page/en/projects](https://sebastianlopezo.page/en/projects).
+Computer Engineer with 4+ years of experience in backend, integrations, and DevSecOps. Lead 20+ FastAPI integration services and a shared Go 1.26+ platform library connecting Zoho CRM with academic systems across 15+ education institutions in Latin America and Spain, plus Azure Container Apps, Bicep, and full OpenTelemetry observability. At a MarTech agency (parallel remote B2B consulting), built a platform publishing 120+ landing pages across 140+ repositories and a 12-service multi-tenant AI decision platform in Go, Rust, and SolidJS. Case studies: [https://sebastianlopezo.page/en/projects](https://sebastianlopezo.page/en/projects).
 
 ## Work Experience
 
@@ -55,9 +57,9 @@ Backend and integration engineer with 4+ years of experience, in the final semes
 : **Sep – Dec 2026**
 - Completed 8 practical Kali Linux modules covering OSINT, Nmap reconnaissance, OWASP Top 10 web auditing, CTF privilege escalation, Wireshark forensics, and NIST/SANS incident response.
 
-**Computer Engineering (Final Semester)**
+**Bachelor's in Computer Engineering**
 : **Politécnico Colombiano Jaime Isaza Cadavid**
-: **2022 – 2026 · Graduation Mar 2027**
+: **2022 – 2026**
 - Computer science, software engineering, distributed systems, AI, networks, and operating systems; created SmartPot (21 public repos, Stack B in Go/Rust/SolidJS) and GoPoli (Next.js/Spring Boot PWA).
 
 **Software Programming Technician**

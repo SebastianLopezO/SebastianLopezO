@@ -1,5 +1,7 @@
 # Sebastián López Osorno
 
+<p class="header-title">Ingeniero Informático · DevSecOps</p>
+
 <p class="header-contact">
 Medellín, Colombia · <a href="mailto:sebastianlopezosorno2005@gmail.com">sebastianlopezosorno2005@gmail.com</a> · +57 300 232 9213<br>
 <a href="https://sebastianlopezo.page">https://sebastianlopezo.page</a> · <a href="https://linkedin.com/in/sebastianlopezosorno">https://linkedin.com/in/sebastianlopezosorno</a> · <a href="https://github.com/SebastianLopezO">https://github.com/SebastianLopezO</a>
@@ -7,7 +9,7 @@ Medellín, Colombia · <a href="mailto:sebastianlopezosorno2005@gmail.com">sebas
 
 ## Perfil profesional
 
-Ingeniero backend y de integraciones con más de 4 años de experiencia, en el último semestre de Ingeniería Informática (grado mar 2027). Lidero más de 20 servicios de integración en FastAPI y una librería compartida en Go 1.26+ que sincronizan Zoho CRM con los sistemas académicos de más de 15 instituciones educativas en Latinoamérica y España, junto con Azure Container Apps, Bicep y observabilidad OpenTelemetry. En una agencia MarTech (consultoría B2B remota en paralelo) construí una plataforma que publica más de 120 landing pages en más de 140 repositorios y una plataforma multi-tenant de decisión IA de 12 servicios en Go, Rust y SolidJS. Casos de estudio: [https://sebastianlopezo.page/es/projects](https://sebastianlopezo.page/es/projects).
+Ingeniero Informático con más de 4 años de experiencia en backend, integraciones y DevSecOps. Lidero más de 20 servicios de integración en FastAPI y una librería compartida en Go 1.26+ que sincronizan Zoho CRM con los sistemas académicos de más de 15 instituciones educativas en Latinoamérica y España, junto con Azure Container Apps, Bicep y observabilidad OpenTelemetry. En una agencia MarTech (consultoría B2B remota en paralelo) construí una plataforma que publica más de 120 landing pages en más de 140 repositorios y una plataforma multi-tenant de decisión IA de 12 servicios en Go, Rust y SolidJS. Casos de estudio: [https://sebastianlopezo.page/es/projects](https://sebastianlopezo.page/es/projects).
 
 ## Experiencia laboral
 
@@ -55,9 +57,9 @@ Ingeniero backend y de integraciones con más de 4 años de experiencia, en el �
 : **Sep – Dic 2026**
 - Completados 8 módulos prácticos en Kali Linux: OSINT, reconocimiento con Nmap, auditoría web OWASP Top 10, CTF con escalada de privilegios, forense en Wireshark y respuesta a incidentes NIST/SANS.
 
-**Ingeniería Informática (Último Semestre)**
+**Ingeniería Informática**
 : **Politécnico Colombiano Jaime Isaza Cadavid**
-: **2022 – 2026 · Grado Mar 2027**
+: **2022 – 2026**
 - Ciencias de la computación, ingeniería de software, sistemas distribuidos, IA, redes y sistemas operativos; creador de SmartPot (21 repos públicos, Stack B en Go/Rust/SolidJS) y GoPoli (PWA en Next.js/Spring Boot).
 
 **Técnico en Programación de Software**

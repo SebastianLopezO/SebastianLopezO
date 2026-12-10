@@ -18,6 +18,14 @@
   margin: 0 0 6px 0;
 }
 
+/* El título profesional bajo el nombre, en texto plano para que el ATS lo lea */
+#resume-preview p.header-title {
+  text-align: center;
+  font-size: 1.2em;
+  font-weight: 600;
+  margin: -6px 0 8px 0;
+}
+
 /* Encabezado de contacto lineal compatible con ATS */
 #resume-preview p.header-contact {
   text-align: center;

@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Sebasti&#225;n L&#243;pez O&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 4, Total Commits  (last year) : 28014, Total PRs: 276, Total Issues: 51, Contributed to (last year): 236</desc>
+        <desc id="descId">Total Stars Earned: 4, Total Commits  (last year) : 28043, Total PRs: 276, Total Issues: 51, Contributed to (last year): 246</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >236</text>
+      >246</text>
     </g>
   </g>
     </svg>

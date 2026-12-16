@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-16T01:29:03.608Z",
+  "generatedAt": "2026-12-16T16:16:28.424Z",
   "login": "SebastianLopezO",
   "github": {
     "visibility": "owner",
     "since": "2022-02-26",
     "totals": {
-      "contributions": 35439,
-      "commits": 34494,
+      "contributions": 35444,
+      "commits": 34499,
       "pullRequests": 276,
       "reviews": 569,
       "issues": 51,
       "repositoriesCreated": 36,
-      "activeDays": 848,
+      "activeDays": 849,
       "days": 1755
     },
     "years": [
@@ -65,27 +65,27 @@
       },
       {
         "year": 2026,
-        "contributions": 27906,
-        "commits": 27413,
+        "contributions": 27911,
+        "commits": 27418,
         "pullRequests": 216,
         "reviews": 259,
         "issues": 0,
         "repositoriesCreated": 15,
         "restricted": 0,
-        "activeDays": 349,
+        "activeDays": 350,
         "days": 350
       }
     ],
     "streaks": {
       "longest": {
-        "days": 548,
+        "days": 549,
         "from": "2025-06-16",
-        "to": "2026-12-15"
+        "to": "2026-12-16"
       },
       "current": {
-        "days": 548,
+        "days": 549,
         "from": "2025-06-16",
-        "to": "2026-12-15"
+        "to": "2026-12-16"
       }
     },
     "bestDay": {
@@ -96,7 +96,7 @@
       2640,
       5797,
       6001,
-      5843,
+      5848,
       4740,
       7009,
       3409
@@ -113,12 +113,12 @@
     "languagesByCommits": [
       {
         "name": "TypeScript",
-        "commits": 14854,
+        "commits": 14855,
         "share": 49.4
       },
       {
         "name": "Python",
-        "commits": 8476,
+        "commits": 8479,
         "share": 28.2
       },
       {
@@ -174,61 +174,61 @@
     "languages": [
       {
         "name": "Python",
-        "percent": 30.43,
+        "percent": 29.97,
         "seconds": 780797,
         "text": "216 hrs 53 mins"
       },
       {
         "name": "Other",
-        "percent": 17.33,
-        "seconds": 444743,
-        "text": "123 hrs 32 mins"
+        "percent": 18.6,
+        "seconds": 484540,
+        "text": "134 hrs 35 mins"
       },
       {
         "name": "Java",
-        "percent": 6.58,
+        "percent": 6.48,
         "seconds": 168803,
         "text": "46 hrs 53 mins"
       },
       {
         "name": "Markdown",
-        "percent": 6.57,
+        "percent": 6.47,
         "seconds": 168620,
         "text": "46 hrs 50 mins"
       },
       {
         "name": "JavaScript",
-        "percent": 5.06,
+        "percent": 4.98,
         "seconds": 129847,
         "text": "36 hrs 4 mins"
       },
       {
         "name": "HTML",
-        "percent": 5.04,
+        "percent": 4.96,
         "seconds": 129250,
         "text": "35 hrs 54 mins"
       },
       {
         "name": "Jupyter",
-        "percent": 4,
+        "percent": 3.94,
         "seconds": 102656,
         "text": "28 hrs 30 mins"
       },
       {
         "name": "YAML",
-        "percent": 3.95,
+        "percent": 3.89,
         "seconds": 101327,
         "text": "28 hrs 8 mins"
       },
       {
         "name": "TypeScript",
-        "percent": 3.1,
+        "percent": 3.05,
         "seconds": 79457,
         "text": "22 hrs 4 mins"
       },
       {
         "name": "Bash",
-        "percent": 2.85,
+        "percent": 2.81,
         "seconds": 73217,
         "text": "20 hrs 20 mins"
       }
@@ -236,33 +236,33 @@
     "editors": [
       {
         "name": "PyCharm",
-        "percent": 44.89,
+        "percent": 44.2,
         "seconds": 1151825,
         "text": "319 hrs 57 mins"
       },
       {
         "name": "WebStorm",
-        "percent": 15.11,
+        "percent": 14.88,
         "seconds": 387760,
         "text": "107 hrs 42 mins"
       },
       {
         "name": "Claude Code",
-        "percent": 13.05,
+        "percent": 12.85,
         "seconds": 334758,
         "text": "92 hrs 59 mins"
       },
       {
         "name": "IntelliJ IDEA",
-        "percent": 11.84,
+        "percent": 11.66,
         "seconds": 303840,
         "text": "84 hrs 24 mins"
       },
       {
-        "name": "WindowsTerminalHost",
-        "percent": 5.58,
-        "seconds": 143088,
-        "text": "39 hrs 44 mins"
+        "name": "ExploradordeWindows",
+        "percent": 6.39,
+        "seconds": 166423,
+        "text": "46 hrs 13 mins"
       }
     ],
     "operatingSystems": [],

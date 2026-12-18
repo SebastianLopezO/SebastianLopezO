@@ -1,0 +1,81 @@
+% ATS-friendly resume style shared by the LaTeX versions of the CV.
+% Compile with pdfLaTeX (Overleaf default) or XeLaTeX/LuaLaTeX. No icons, no
+% columns, no text boxes: every fact is plain text an ATS can read.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{ats-resume}[2026/12/11 ATS-friendly resume]
+
+\RequirePackage[letterpaper,top=0.5in,bottom=0.5in,left=0.55in,right=0.55in]{geometry}
+\RequirePackage[T1]{fontenc}
+\RequirePackage[utf8]{inputenc}
+\RequirePackage{textcomp}
+\RequirePackage[scaled=0.92]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\RequirePackage{titlesec}
+\RequirePackage{enumitem}
+\RequirePackage{needspace}
+\RequirePackage[hidelinks]{hyperref}
+
+% ATS parsers read the text, not the glyphs. The generated sources write
+% "Pro{}file" instead of "Profile": the empty group keeps the ligature out of
+% the PDF, so the extracted text is always "Profile".
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedright
+\urlstyle{same}
+
+% Keep the extracted text searchable in PDF readers and ATS parsers.
+\ifdefined\pdfgentounicode
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+\fi
+
+\titleformat{\section}
+    {\large\bfseries}
+    {}{0em}{}
+    [\vspace{-0.55em}\rule{\linewidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{0.7em}{0.35em}
+
+\newcommand{\resumeName}[1]{%
+    {\centering\Huge\bfseries #1\par}%
+    \vspace{2pt}%
+}
+\newcommand{\resumeTitle}[1]{%
+    {\centering\large\bfseries #1\par}%
+    \vspace{2pt}%
+}
+\newcommand{\resumeContact}[1]{%
+    {\centering\small #1\par}%
+    \vspace{3pt}%
+}
+
+% Title on its own line, then the company and the dates; two lines per entry keep
+% long names from overflowing and give the parser a clean reading order.
+\newcommand{\entry}[3]{%
+    \needspace{4\baselineskip}%
+    \vspace{3pt}%
+    \textbf{#1}\par\nopagebreak
+    \textbf{#2}\hfill #3\par\nopagebreak
+    \vspace{1pt}%
+}
+\newcommand{\cert}[3]{%
+    \needspace{3\baselineskip}%
+    \vspace{2pt}%
+    \textbf{#1}\par\nopagebreak
+    #2\hfill #3\par\nopagebreak
+    \vspace{1pt}%
+}
+\newcommand{\project}[1]{%
+    \needspace{4\baselineskip}%
+    \vspace{3pt}%
+    \textbf{#1}\par\nopagebreak
+}
+\newcommand{\skill}[2]{%
+    \needspace{3\baselineskip}%
+    \textbf{#1:} #2\par
+}
+
+\newenvironment{bullets}{%
+    \begin{itemize}[leftmargin=1.15em,itemsep=1pt,topsep=2pt,parsep=0pt,partopsep=0pt]%
+    }{\end{itemize}}

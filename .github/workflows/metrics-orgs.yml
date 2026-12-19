@@ -3,6 +3,9 @@ name: Organization Metrics
 on:
   schedule:
     - cron: "0 1 * * *"
+  push:
+    paths:
+      - ".github/workflows/metrics-orgs.yml"
   workflow_dispatch:
 
 concurrency:
@@ -75,7 +78,6 @@ jobs:
           base: header, activity, community, repositories, metadata
           config_timezone: America/Bogota
 
-
       # =============================
       # VocationalSebastian-s
       # =============================
@@ -113,7 +115,7 @@ jobs:
           config_timezone: America/Bogota
 
       # =============================
-      #  ADCOM-Group
+      # ADCOM-Group
       # =============================
       - name: ADCOM-Group
         uses: lowlighter/metrics@v3.34
@@ -125,7 +127,31 @@ jobs:
           config_timezone: America/Bogota
 
       # =============================
-      #  GoPoli
+      # VinceroTech
+      # =============================
+      - name: VinceroTech
+        uses: lowlighter/metrics@v3.34
+        with:
+          filename: metrics/orgs/metrics.vincerotech.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: VinceroTech
+          base: header, activity, community, repositories, metadata
+          config_timezone: America/Bogota
+
+      # =============================
+      # adcomgroupco
+      # =============================
+      - name: adcomgroupco
+        uses: lowlighter/metrics@v3.34
+        with:
+          filename: metrics/orgs/metrics.adcomgroupco.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: adcomgroupco
+          base: header, activity, community, repositories, metadata
+          config_timezone: America/Bogota
+
+      # =============================
+      # GoPoli
       # =============================
       - name: GoPoli
         uses: lowlighter/metrics@v3.34

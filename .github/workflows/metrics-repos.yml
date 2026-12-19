@@ -3,6 +3,9 @@ name: Repository Metrics
 on:
   schedule:
     - cron: "0 2 * * *"
+  push:
+    paths:
+      - ".github/workflows/metrics-repos.yml"
   workflow_dispatch:
 
 concurrency:
@@ -45,16 +48,16 @@ jobs:
           plugin_followup: yes
 
       # =============================
-      # 🗄️ SmartPot-DB
+      # 🧠 SmartPot-AI
       # =============================
-      - name: SmartPot-DB
+      - name: SmartPot-AI
         uses: lowlighter/metrics@v3.34
         with:
           template: repository
-          filename: metrics/repos/smartpot-db.svg
+          filename: metrics/repos/smartpot-ai.svg
           token: ${{ secrets.METRICS_TOKEN }}
           user: SmartPotTech
-          repo: SmartPot-DB
+          repo: SmartPot-AI
           plugin_lines: yes
           plugin_followup: yes
 
@@ -73,30 +76,44 @@ jobs:
           plugin_followup: yes
 
       # =============================
-      # 🔁 SmartPot-Proxy
+      # 🏋️ SmartPot-Trainer
       # =============================
-      - name: SmartPot-Proxy
+      - name: SmartPot-Trainer
         uses: lowlighter/metrics@v3.34
         with:
           template: repository
-          filename: metrics/repos/smartpot-proxy.svg
+          filename: metrics/repos/smartpot-trainer.svg
           token: ${{ secrets.METRICS_TOKEN }}
           user: SmartPotTech
-          repo: SmartPot-Proxy
+          repo: SmartPot-Trainer
           plugin_lines: yes
           plugin_followup: yes
 
       # =============================
-      # 📦 SmartPot-Mail
+      # 🧩 SmartPot-MCP
       # =============================
-      - name: SmartPot-Mail
+      - name: SmartPot-MCP
         uses: lowlighter/metrics@v3.34
         with:
           template: repository
-          filename: metrics/repos/smartpot-mail.svg
+          filename: metrics/repos/smartpot-mcp.svg
           token: ${{ secrets.METRICS_TOKEN }}
           user: SmartPotTech
-          repo: SmartPot-Mail
+          repo: SmartPot-MCP
+          plugin_lines: yes
+          plugin_followup: yes
+
+      # =============================
+      # 🗄️ SmartPot-DB
+      # =============================
+      - name: SmartPot-DB
+        uses: lowlighter/metrics@v3.34
+        with:
+          template: repository
+          filename: metrics/repos/smartpot-db.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: SmartPotTech
+          repo: SmartPot-DB
           plugin_lines: yes
           plugin_followup: yes
 
@@ -115,16 +132,16 @@ jobs:
           plugin_followup: yes
 
       # =============================
-      # 📊 SmartPot-DataAnalytics
+      # 📡 SmartPot-Broker
       # =============================
-      - name: SmartPot-DataAnalytics
+      - name: SmartPot-Broker
         uses: lowlighter/metrics@v3.34
         with:
           template: repository
-          filename: metrics/repos/smartpot-dataanalytics.svg
+          filename: metrics/repos/smartpot-broker.svg
           token: ${{ secrets.METRICS_TOKEN }}
           user: SmartPotTech
-          repo: SmartPot-DataAnalytics
+          repo: SmartPot-Broker
           plugin_lines: yes
           plugin_followup: yes
 
@@ -139,5 +156,19 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           user: SmartPotTech
           repo: SmartPot-DataGenerator
+          plugin_lines: yes
+          plugin_followup: yes
+
+      # =============================
+      # 📦 SmartPot-Mail
+      # =============================
+      - name: SmartPot-Mail
+        uses: lowlighter/metrics@v3.34
+        with:
+          template: repository
+          filename: metrics/repos/smartpot-mail.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: SmartPotTech
+          repo: SmartPot-Mail
           plugin_lines: yes
           plugin_followup: yes

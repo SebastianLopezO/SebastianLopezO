@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-24T12:44:43.292Z",
+  "generatedAt": "2026-12-25T12:32:55.958Z",
   "login": "SebastianLopezO",
   "github": {
     "visibility": "owner",
     "since": "2022-02-26",
     "totals": {
-      "contributions": 38794,
-      "commits": 37847,
+      "contributions": 38795,
+      "commits": 37848,
       "pullRequests": 277,
       "reviews": 569,
       "issues": 51,
       "repositoriesCreated": 37,
       "activeDays": 856,
-      "days": 1763
+      "days": 1764
     },
     "years": [
       {
@@ -65,15 +65,15 @@
       },
       {
         "year": 2026,
-        "contributions": 31261,
-        "commits": 30766,
+        "contributions": 31262,
+        "commits": 30767,
         "pullRequests": 217,
         "reviews": 259,
         "issues": 0,
         "repositoriesCreated": 16,
         "restricted": 0,
         "activeDays": 357,
-        "days": 358
+        "days": 359
       }
     ],
     "streaks": {
@@ -97,7 +97,7 @@
       5828,
       6003,
       6560,
-      4847,
+      4848,
       7563,
       4950
     ],
@@ -113,7 +113,7 @@
     "languagesByCommits": [
       {
         "name": "TypeScript",
-        "commits": 15294,
+        "commits": 15295,
         "share": 47.4
       },
       {
@@ -181,8 +181,8 @@
       {
         "name": "Other",
         "percent": 21.46,
-        "seconds": 585161,
-        "text": "162 hrs 32 mins"
+        "seconds": 585217,
+        "text": "162 hrs 33 mins"
       },
       {
         "name": "Markdown",
@@ -261,8 +261,8 @@
       {
         "name": "ExploradordeWindows",
         "percent": 8.25,
-        "seconds": 224990,
-        "text": "62 hrs 29 mins"
+        "seconds": 225024,
+        "text": "62 hrs 30 mins"
       }
     ],
     "operatingSystems": [],

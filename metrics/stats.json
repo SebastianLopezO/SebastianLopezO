@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-31T13:25:27.342Z",
+  "generatedAt": "2027-01-01T13:54:41.765Z",
   "login": "SebastianLopezO",
   "github": {
     "visibility": "owner",
     "since": "2022-02-26",
     "totals": {
-      "contributions": 39798,
-      "commits": 38851,
+      "contributions": 40287,
+      "commits": 39340,
       "pullRequests": 277,
       "reviews": 569,
       "issues": 51,
       "repositoriesCreated": 37,
-      "activeDays": 864,
-      "days": 1770
+      "activeDays": 865,
+      "days": 1771
     },
     "years": [
       {
@@ -65,8 +65,8 @@
       },
       {
         "year": 2026,
-        "contributions": 32265,
-        "commits": 31770,
+        "contributions": 32746,
+        "commits": 32251,
         "pullRequests": 217,
         "reviews": 259,
         "issues": 0,
@@ -74,18 +74,30 @@
         "restricted": 0,
         "activeDays": 365,
         "days": 365
+      },
+      {
+        "year": 2027,
+        "contributions": 8,
+        "commits": 8,
+        "pullRequests": 0,
+        "reviews": 0,
+        "issues": 0,
+        "repositoriesCreated": 0,
+        "restricted": 0,
+        "activeDays": 1,
+        "days": 1
       }
     ],
     "streaks": {
       "longest": {
-        "days": 564,
+        "days": 565,
         "from": "2025-06-16",
-        "to": "2026-12-31"
+        "to": "2027-01-01"
       },
       "current": {
-        "days": 564,
+        "days": 565,
         "from": "2025-06-16",
-        "to": "2026-12-31"
+        "to": "2027-01-01"
       }
     },
     "bestDay": {
@@ -95,11 +107,11 @@
     "weekdays": [
       3086,
       5861,
-      6442,
-      6598,
-      5011,
-      7590,
-      5210
+      6516,
+      6605,
+      5410,
+      7598,
+      5211
     ],
     "repositories": {
       "owned": 31,
@@ -113,38 +125,38 @@
     "languagesByCommits": [
       {
         "name": "TypeScript",
-        "commits": 15406,
-        "share": 46.3
+        "commits": 15424,
+        "share": 45.7
       },
       {
         "name": "Python",
-        "commits": 9465,
-        "share": 28.5
+        "commits": 9690,
+        "share": 28.7
       },
       {
         "name": "Go",
-        "commits": 2577,
-        "share": 7.7
+        "commits": 2666,
+        "share": 7.9
       },
       {
         "name": "Java",
         "commits": 1387,
-        "share": 4.2
+        "share": 4.1
       },
       {
         "name": "Rust",
-        "commits": 833,
-        "share": 2.5
-      },
-      {
-        "name": "JavaScript",
-        "commits": 796,
-        "share": 2.4
+        "commits": 873,
+        "share": 2.6
       },
       {
         "name": "PowerShell",
-        "commits": 765,
-        "share": 2.3
+        "commits": 861,
+        "share": 2.6
+      },
+      {
+        "name": "JavaScript",
+        "commits": 817,
+        "share": 2.4
       },
       {
         "name": "Jupyter Notebook",
@@ -174,61 +186,61 @@
     "languages": [
       {
         "name": "Python",
-        "percent": 28.22,
+        "percent": 27.86,
         "seconds": 785669,
         "text": "218 hrs 14 mins"
       },
       {
         "name": "Other",
-        "percent": 23.07,
-        "seconds": 642070,
-        "text": "178 hrs 21 mins"
+        "percent": 24.05,
+        "seconds": 678288,
+        "text": "188 hrs 24 mins"
       },
       {
         "name": "Markdown",
-        "percent": 6.49,
+        "percent": 6.4,
         "seconds": 180539,
         "text": "50 hrs 8 mins"
       },
       {
         "name": "Java",
-        "percent": 6.06,
+        "percent": 5.99,
         "seconds": 168803,
         "text": "46 hrs 53 mins"
       },
       {
         "name": "JavaScript",
-        "percent": 4.66,
+        "percent": 4.6,
         "seconds": 129847,
         "text": "36 hrs 4 mins"
       },
       {
         "name": "HTML",
-        "percent": 4.64,
+        "percent": 4.58,
         "seconds": 129250,
         "text": "35 hrs 54 mins"
       },
       {
         "name": "Jupyter",
-        "percent": 3.69,
+        "percent": 3.64,
         "seconds": 102656,
         "text": "28 hrs 30 mins"
       },
       {
         "name": "YAML",
-        "percent": 3.69,
+        "percent": 3.64,
         "seconds": 102618,
         "text": "28 hrs 30 mins"
       },
       {
         "name": "TypeScript",
-        "percent": 2.85,
+        "percent": 2.82,
         "seconds": 79457,
         "text": "22 hrs 4 mins"
       },
       {
         "name": "Bash",
-        "percent": 2.63,
+        "percent": 2.6,
         "seconds": 73217,
         "text": "20 hrs 20 mins"
       }
@@ -236,33 +248,33 @@
     "editors": [
       {
         "name": "PyCharm",
-        "percent": 41.38,
+        "percent": 40.85,
         "seconds": 1151825,
         "text": "319 hrs 57 mins"
       },
       {
         "name": "WebStorm",
-        "percent": 13.93,
+        "percent": 13.75,
         "seconds": 387760,
         "text": "107 hrs 42 mins"
       },
       {
         "name": "Claude Code",
-        "percent": 12.83,
+        "percent": 12.66,
         "seconds": 357119,
         "text": "99 hrs 11 mins"
       },
       {
         "name": "IntelliJ IDEA",
-        "percent": 10.92,
+        "percent": 10.77,
         "seconds": 303840,
         "text": "84 hrs 24 mins"
       },
       {
         "name": "ExploradordeWindows",
-        "percent": 8.9,
-        "seconds": 247692,
-        "text": "68 hrs 48 mins"
+        "percent": 9.55,
+        "seconds": 269321,
+        "text": "74 hrs 48 mins"
       }
     ],
     "operatingSystems": [],
